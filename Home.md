@@ -16,10 +16,10 @@
 
 | Jogador                 | Organizador de partida |
 |:--:                     |:--:|
-|encontrar partidas       | criar uma partida|
-|inscrever em uma partida | gerenciar a lista de jogadores|
-|criar uma partida        | cancelar uma partida|
-|avaliar jogadores        |
+|Encontrar partidas       | Criar uma partida|
+|Inscrever em uma partida | Gerenciar a lista de jogadores|
+|Criar uma partida        | Cancelar uma partida|
+|Avaliar jogadores        |
 
 
 2. Descrições resumidas dos casos de uso:
