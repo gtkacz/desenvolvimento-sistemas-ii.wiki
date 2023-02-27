@@ -12,14 +12,14 @@
 
 # Modelo de caso de uso
 
-Casos de uso por ator: 
+1. Casos de uso por ator: 
 
-Jogador                  | Organizador de partida
---------------------------------------------
-encontrar partidas       | criar uma partida
-inscrever em uma partida | gerenciar a lista de jogadores
-criar uma partida        | cancelar uma partida
-avaliar jogadores        | .
+| Jogador | Organizador de partida |
+|--|--|
+|encontrar partidas | criar uma partida|
+|inscrever em uma partida | gerenciar a lista de jogadores|
+|criar uma partida               | cancelar uma partida|
+|avaliar jogadores               |
 
 
 2. Descrições resumidas dos casos de uso:
