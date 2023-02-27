@@ -14,12 +14,12 @@
 
 1. Casos de uso por ator: 
 
-| Jogador | Organizador de partida |
-|--|--|
-|encontrar partidas | criar uma partida|
+| Jogador                 | Organizador de partida |
+|:--:                     |:--:|
+|encontrar partidas       | criar uma partida|
 |inscrever em uma partida | gerenciar a lista de jogadores|
-|criar uma partida               | cancelar uma partida|
-|avaliar jogadores               |
+|criar uma partida        | cancelar uma partida|
+|avaliar jogadores        |
 
 
 2. Descrições resumidas dos casos de uso:
