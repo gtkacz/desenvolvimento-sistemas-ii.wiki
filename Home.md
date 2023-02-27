@@ -44,21 +44,3 @@
  O jogador inicia o aplicativo e procura por partidas disponíveis próximas à sua localização. Ele seleciona uma partida e verifica se há vagas disponíveis. Se houver, ele fornece suas informações e confirma sua inscrição. O sistema envia uma notificação ao organizador da partida, que pode confirmar ou rejeitar a inscrição. Se a inscrição for confirmada, o jogador é adicionado à lista de jogadores inscritos na partida e recebe uma confirmação. Caso contrário, o jogador é informado da rejeição e pode procurar outras partidas disponíveis.
 
  4. ![Diagrama de caso de uso](https://i.imgur.com/ewTZmyF.png)
-```plantuml
-@startuml
-    left to right direction
-
-    actor Jogador
-    actor "Organizador de partida" as Organizador
-
-    Jogador --> (Encontrar partidas)
-    Jogador --> (Inscrever em uma partida)
-    Jogador --> (Avaliar jogadores)
-
-    Jogador --> (Criar uma partida)
-    
-    Organizador --> (Criar uma partida)
-    Organizador --> (Gerenciar a lista de jogadores)
-    Organizador --> (Cancelar uma partida)
-@enduml
-```
