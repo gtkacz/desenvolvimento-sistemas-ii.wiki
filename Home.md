@@ -26,9 +26,6 @@
  |Avaliar jogadores           |
 
 
-***
-
-
  2. Descrições resumidas dos casos de uso:
 
 * **Encontrar partidas:** o jogador visualiza uma lista de partidas disponíveis próximas à sua localização.
