@@ -16,7 +16,7 @@
 
 # Modelo de caso de uso
 
- 1. Casos de uso por ator: 
+###  1. Casos de uso por ator: 
 
  | Jogador                    | Organizador de partida        |
  |:--:                        |:--:                           |
@@ -26,7 +26,7 @@
  |Avaliar jogadores           |
 
 
- 2. Descrições resumidas dos casos de uso:
+###  2. Descrições resumidas dos casos de uso:
 
 * **Encontrar partidas:** o jogador visualiza uma lista de partidas disponíveis próximas à sua localização.
 * **Se inscrever em uma partida:** o jogador se inscreve em uma partida existente, fornecendo seus dados e confirmando sua presença.
@@ -38,11 +38,11 @@
 * **Cancelar uma partida:** o organizador de partida cancela uma partida existente.
 
 
- 3. Caso de uso crítico: Se inscrever em uma partida
+###  3. Caso de uso crítico: Se inscrever em uma partida
 
 **Descrição completa:**
  O jogador inicia o aplicativo e procura por partidas disponíveis próximas à sua localização. Ele seleciona uma partida e verifica se há vagas disponíveis. Se houver, ele fornece suas informações e confirma sua inscrição. O sistema envia uma notificação ao organizador da partida, que pode confirmar ou rejeitar a inscrição. Se a inscrição for confirmada, o jogador é adicionado à lista de jogadores inscritos na partida e recebe uma confirmação. Caso contrário, o jogador é informado da rejeição e pode procurar outras partidas disponíveis.
 
- 4. Diagrama de caso de uso UML
+###  4. Diagrama de caso de uso UML
 
 ![Diagrama de caso de uso](https://i.imgur.com/ewTZmyF.png)
