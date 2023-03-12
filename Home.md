@@ -109,4 +109,4 @@
 
 ###  4. Diagrama de caso de uso UML
 
-![Diagrama de caso de uso](https://i.imgur.com/ewTZmyF.png)
+![Diagrama de caso de uso](img/usecase.png)
