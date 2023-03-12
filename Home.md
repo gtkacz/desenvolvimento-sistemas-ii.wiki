@@ -125,10 +125,10 @@
 
 * O modelo de domínio representa as entidades e relacionamentos no sistema. O modelo é composto por três classes: Jogador, Organizador e Partida.
 
-A classe Jogador representa o jogador no sistema. Possui atributos como nome, telefone, localização e posição, definidos usando padrões de análise. A classe também possui operações como encontrarPartidas(), entrarPartida() e avaliarJogador(), criadas a partir dos casos de uso.
+* A classe Jogador representa o jogador no sistema. Possui atributos como nome, telefone, localização e posição, definidos usando padrões de análise. A classe também possui operações como encontrarPartidas(), entrarPartida() e avaliarJogador(), criadas a partir dos casos de uso.
 
-A classe Organizador representa o organizador no sistema. Possui atributos como nome e telefone, definidos usando padrões de análise. A classe também possui operações como criarPartida(), cancelarPartida() e gerenciarjogadores(), criadas a partir dos casos de uso.
+* A classe Organizador representa o organizador no sistema. Possui atributos como nome e telefone, definidos usando padrões de análise. A classe também possui operações como criarPartida(), cancelarPartida() e gerenciarjogadores(), criadas a partir dos casos de uso.
 
-A classe Partida representa uma correspondência no sistema. Possui atributos como localização, horário e status. A classe também possui operações como addJogador(), removerJogador() e getJogadores(). Neste caso, tanto os atributos como as operações foram definidos usando padrões de análise.
+* A classe Partida representa uma correspondência no sistema. Possui atributos como localização, horário e status. A classe também possui operações como addJogador(), removerJogador() e getJogadores(). Neste caso, tanto os atributos como as operações foram definidos usando padrões de análise.
 
-Os relacionamentos entre essas classes também são descritos no modelo. Um Jogador pode jogar em várias Partidas, e uma Partida pode ter vários Jogadores. Um Organizador pode organizar várias Partidas e uma Partida pode ser organizada por um Organizador. Um Organizador também pode gerenciar vários Jogadores, e um Jogador pode ser gerenciado por vários Organizadores. Todos estes foram definidos usando padrões de análise.
+* Os relacionamentos entre essas classes também são descritos no modelo. Um Jogador pode jogar em várias Partidas, e uma Partida pode ter vários Jogadores. Um Organizador pode organizar várias Partidas e uma Partida pode ser organizada por um Organizador. Um Organizador também pode gerenciar vários Jogadores, e um Jogador pode ser gerenciado por vários Organizadores. Todos estes foram definidos usando padrões de análise.
