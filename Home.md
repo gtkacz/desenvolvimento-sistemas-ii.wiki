@@ -18,12 +18,16 @@
 
 ###  1. Casos de uso por ator: 
 
+***
+
  | Jogador                    | Organizador de partida        |
  |:--:                        |:--:                           |
  |Encontrar partidas          | Criar uma partida             |
  |Se inscrever em uma partida | Gerenciar a lista de jogadores|
  |Criar uma partida           | Cancelar uma partida          |
  |Avaliar jogadores           |
+
+***
 
 
 ###  2. Descrições resumidas dos casos de uso:
@@ -40,11 +44,68 @@
 
 * **Cancelar uma partida:** O organizador de partida acessa a lista de partidas criadas por ele. O organizador de partida seleciona a partida que deseja cancelar. O organizador de partida confirma que deseja cancelar a partida. O sistema notifica os jogadores inscritos na partida que a mesma foi cancelada. O sistema remove a partida cancelada da lista de partidas.
 
+***
 
-###  3. Caso de uso crítico: Se inscrever em uma partida
+###  3. Caso de uso crítico: Encontrar Partidas
 
-**Descrição completa:**
- O jogador inicia o aplicativo e procura por partidas disponíveis próximas à sua localização. Ele seleciona uma partida e verifica se há vagas disponíveis. Se houver, ele fornece suas informações e confirma sua inscrição. O sistema envia uma notificação ao organizador da partida, que pode confirmar ou rejeitar a inscrição. Se a inscrição for confirmada, o jogador é adicionado à lista de jogadores inscritos na partida e recebe uma confirmação. Caso contrário, o jogador é informado da rejeição e pode procurar outras partidas disponíveis.
+| **Especificação de caso de uso** | |
+|--|--|
+| **Identificador** | UC01 |
+| **Nome** | Encontrar Partidas |
+| **Atores** | Jogador |
+| **Sumário** | Permitir que o jogador encontre partidas de futebol amador próximas à sua localização. |
+| **Pré-condição** | O jogador deve estar logado na plataforma. O GPS do celular do jogador deve estar habilitado. Deve haver partidas disponíveis na plataforma. |
+| **Pós-condição** | O jogador está inscrito na partida selecionada. O organizador da partida recebeu uma notificação sobre a inscrição do jogador. |
+| **Pontos de Inclusão** |  |
+| **Pontos de Extensão** |  |
+
+***
+
+| **Fluxo Principal** |  |
+|--|--|
+| Ações do Ator | Ações do Sistema |
+|1. O jogador abre o aplicativo e seleciona a opção "Encontrar Partidas". | |
+| |2. O sistema acessa a localização atual do jogador por meio do GPS do celular.|
+| |3. O sistema exibe uma lista de partidas de futebol amador próximas à localização atual do jogador.|
+|4. O jogador pode filtrar a lista de partidas por data, horário, localização ou nível de habilidade.| |
+|5. O jogador seleciona a partida desejada para obter mais detalhes.| |
+| |6. O sistema exibe informações detalhadas da partida, incluindo data, horário, localização, número de jogadores necessários, nível de habilidade e avaliação dos jogadores.|
+|7. O jogador pode optar por se inscrever na partida, fornecendo seus dados e confirmando sua presença.| |
+| | 8. O sistema confirma a inscrição do jogador na partida e envia uma notificação ao organizador da partida.|
+
+***
+
+**Fluxo Alternativo 1:** Não há partidas disponíveis|  
+|--|
+| Se não houver partidas disponíveis próximas à localização atual do jogador, o sistema exibe uma mensagem informando ao jogador. |  
+
+**Fluxo Alternativo 2:** Usuário opta por criar uma nova partida|
+|--|
+| Se o usuário não estiver satisfeito com as partidas disponíveis, ele pode optar por criar uma nova partida. Nesse caso, o sistema redireciona o usuário para o caso de uso "Criar uma partida". |
+
+***
+
+|  **Fluxo de Exceção 1:** O jogador não consegue se conectar ao servidor | |
+|--|--|
+| **Ações do Ator** | **Ações do Sistema** |
+|1.1 O jogador recebe uma mensagem de erro indicando que não foi possível se conectar ao servidor. | |
+| | 1.2 O sistema oferece a opção de tentar se conectar novamente. |
+
+
+|  **Fluxo de Exceção 2:** Não há partidas disponíveis próximas à localização do jogador | |
+|--|--|
+| **Ações do Ator** | **Ações do Sistema** |
+| 2.1 O jogador recebe uma mensagem indicando que não há partidas disponíveis próximas à sua localização. | |
+| |2.2 O sistema oferece a opção de procurar partidas em outra localidade ou de criar uma nova partida.|
+
+
+|  **Fluxo de Exceção 3:** O jogador não tem permissão para visualizar as partidas | |
+|--|--|
+| **Ações do Ator** | **Ações do Sistema** |
+| 3.1 O jogador recebe uma mensagem de erro indicando que não tem permissão para visualizar as partidas. | |
+| | 3.2 O sistema oferece a opção de entrar em contato com o suporte para obter mais informações. |
+
+***
 
 ###  4. Diagrama de caso de uso UML
 
