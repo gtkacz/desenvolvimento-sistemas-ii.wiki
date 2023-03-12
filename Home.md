@@ -121,6 +121,42 @@
 
 ###  1. Modelo de Domínio: 
 
+```mermaid
+classDiagram
+    class Usuario{
+        +nome : str
+        +telefone : str
+        +partidas : array[Partida]
+    }
+    class Jogador{
+        +localizacao : str
+        +posicao : str
+        +encontrarPartidas()
+        +entrarPartida()
+        +avaliarJogador()
+    }
+    class Organizador{
+        +criarPartida()
+        +cancelarPartida()
+        +gerenciarJogadores()
+    }
+    class Partida{
+        +localizacao : str
+        +horario : DateTime
+        +status : bool
+        +jogadores : array[Jogador]
+        +organizador : Organizador
+        +addJogador()
+        +removerJogador()
+        +getJogadores()
+    }
+    Usuario <|-- Jogador
+    Usuario <|-- Organizador
+    Jogador "*" -- "1" Partida : participa de
+    Organizador "*" -- "1" Partida : organiza
+    Organizador "*" -- "*" Jogador : gerencia
+```
+
 ![Modelo de domínio](https://github.com/gtkacz/desenvolvimento-sistemas-ii/raw/main/img/domainmodel.png)
 
 * O modelo de domínio representa as entidades e relacionamentos no sistema. O modelo é composto por três classes: Jogador, Organizador e Partida.
