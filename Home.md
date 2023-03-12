@@ -110,3 +110,15 @@
 ###  4. Diagrama de caso de uso UML
 
 ![Diagrama de caso de uso](https://github.com/gtkacz/desenvolvimento-sistemas-ii/raw/main/img/usecase.png)
+
+
+
+***
+
+
+# Modelagem de negócio e prototipação
+
+
+###  1. Modelo de Domínio: 
+
+*  ![Modelo de domínio](https://github.com/gtkacz/desenvolvimento-sistemas-ii/raw/main/img/domainmodel.png)
