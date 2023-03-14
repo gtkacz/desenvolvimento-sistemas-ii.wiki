@@ -184,7 +184,7 @@ Por fim, a modelagem foi refinada e aprimorada levando em consideração padrõe
 ![Captura de Tela (1)](https://user-images.githubusercontent.com/101228927/224986771-b3913942-8831-47e5-8061-4c26787c1a6f.png)
 
 
-### Link: https://www.figma.com/file/GHHIyuJPwRW3tXJI8y4Ja3/Untitled?node-id=1%3A3&t=AjHGx5uFtPK6zjIr-1
+### Link: https://www.figma.com/proto/GHHIyuJPwRW3tXJI8y4Ja3/Untitled?node-id=1%3A4&scaling=scale-down&page-id=1%3A3&starting-point-node-id=1%3A4
 ***
 
 
