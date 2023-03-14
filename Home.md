@@ -161,15 +161,23 @@ classDiagram
     Local "1" -- "1" Partida : ocorre em
 ```
 
-* O modelo de domínio representa as entidades e relacionamentos no sistema. O modelo é composto por três classes: Jogador, Organizador e Partida.
+A modelagem foi realizada levando em consideração os requisitos do sistema e os principais casos de uso identificados.
 
-* A classe Jogador representa o jogador no sistema. Possui atributos como nome, telefone, localização e posição, definidos usando padrões de análise. A classe também possui operações como encontrarPartidas(), entrarPartida() e avaliarJogador(), criadas a partir dos casos de uso.
+Inicialmente, foi definida a classe Usuario que representa um usuário do sistema e que possui atributos comuns a jogadores e organizadores, como nome e telefone. A partir daí, foram definidas as classes Jogador e Organizador, que herdam os atributos da classe Usuario e adicionam atributos específicos de cada tipo de usuário.
 
-* A classe Organizador representa o organizador no sistema. Possui atributos como nome e telefone, definidos usando padrões de análise. A classe também possui operações como criarPartida(), cancelarPartida() e gerenciarjogadores(), criadas a partir dos casos de uso.
+A classe Partida representa uma partida que pode ser organizada por um Organizador e na qual podem participar um ou mais Jogadores. A classe Partida tem uma relação de associação com a classe Jogador, indicando que um jogador pode participar de várias partidas e uma partida pode ter vários jogadores. A classe Partida também tem uma relação de associação com a classe Organizador, indicando que um organizador pode organizar várias partidas e uma partida é organizada por apenas um organizador.
 
-* A classe Partida representa uma correspondência no sistema. Possui atributos como localização, horário e status. A classe também possui operações como addJogador(), removerJogador() e getJogadores(). Neste caso, tanto os atributos como as operações foram definidos usando padrões de análise.
+A classe ListaJogadores foi criada para gerenciar a lista de jogadores de uma partida. Essa classe tem uma relação de associação com a classe Jogador, indicando que uma lista de jogadores pode conter vários jogadores e um jogador pode estar em várias listas de jogadores.
 
-* Os relacionamentos entre essas classes também são descritos no modelo. Um Jogador pode jogar em várias Partidas, e uma Partida pode ter vários Jogadores. Um Organizador pode organizar várias Partidas e uma Partida pode ser organizada por um Organizador. Um Organizador também pode gerenciar vários Jogadores, e um Jogador pode ser gerenciado por vários Organizadores. Todos estes foram definidos usando padrões de análise.
+Para aprimorar a modelagem, a classe Local foi adicionada, representando um local onde as partidas podem ocorrer. Essa classe tem atributos como nome, endereço, coordenadas de latitude e longitude, e uma lista de partidas que podem ocorrer no local. A classe Local tem uma relação de associação com a classe Partida, indicando que uma partida pode ocorrer em vários locais e um local pode ter várias partidas ocorrendo nele.
+
+Por fim, a modelagem foi refinada e aprimorada levando em consideração padrões de análise e práticas recomendadas de modelagem de objetos, como a separação de responsabilidades e a coesão entre as classes. Foram definidos os métodos necessários em cada classe para realizar as operações requeridas pelo sistema, como criar partidas, adicionar e remover jogadores, entre outras.
+
+
+
+
+
+
 ***
 # Prototipação
 
