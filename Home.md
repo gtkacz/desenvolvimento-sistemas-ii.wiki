@@ -169,4 +169,10 @@ classDiagram
 
 * Os relacionamentos entre essas classes também são descritos no modelo. Um Jogador pode jogar em várias Partidas, e uma Partida pode ter vários Jogadores. Um Organizador pode organizar várias Partidas e uma Partida pode ser organizada por um Organizador. Um Organizador também pode gerenciar vários Jogadores, e um Jogador pode ser gerenciado por vários Organizadores. Todos estes foram definidos usando padrões de análise.
 ***
-#Figma
+# Figma
+
+### link: https://www.figma.com/file/GHHIyuJPwRW3tXJI8y4Ja3/Untitled?node-id=1%3A3&t=AjHGx5uFtPK6zjIr-1
+***
+
+
+
