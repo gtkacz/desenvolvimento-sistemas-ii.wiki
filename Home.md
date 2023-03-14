@@ -121,43 +121,45 @@
 
 ###  1. Modelo de Domínio: 
 
+
 ```mermaid
 classDiagram
     class Usuario{
-        +nome : str
-        +telefone : str
-        +partidas : array[Partida]
+        -nome : str
+        -telefone : str
+        -partidas : array[Partida]
     }
     class Jogador{
-        +localizacao : str
-        +posicao : str
-        +encontrarPartidas()
-        +entrarPartida()
-        +avaliarJogador()
+        -localizacao : str
+        -posicao : str
     }
     class Organizador{
-        +criarPartida()
-        +cancelarPartida()
-        +gerenciarJogadores()
     }
     class Partida{
-        +localizacao : str
-        +horario : DateTime
-        +status : bool
-        +jogadores : array[Jogador]
-        +organizador : Organizador
-        +addJogador()
-        +removerJogador()
-        +getJogadores()
+        -localizacao : str
+        -horario : DateTime
+        -status : bool
+        -jogadores : array[Jogador]
+        -organizador : Organizador
+    }
+    class ListaJogadores{
+        -jogadores: array[Jogador]
+    }
+    class Local{
+        -nome: str
+        -endereco: str
+        -latitude: float
+        -longitude: float
+        -partidas: array[Partida]
     }
     Usuario <|-- Jogador
     Usuario <|-- Organizador
-    Jogador "*" -- "1" Partida : participa de
-    Organizador "*" -- "1" Partida : organiza
-    Organizador "*" -- "*" Jogador : gerencia
+    Jogador "2..*" -- "1" Partida : participa de
+    Organizador "1" -- "1" Partida : organiza
+    Organizador "1" -- "1" ListaJogadores : gerencia
+    ListaJogadores "1..*" -- "*" Jogador : contém
+    Local "1" -- "1" Partida : ocorre em
 ```
-
-![Modelo de domínio](https://github.com/gtkacz/desenvolvimento-sistemas-ii/raw/main/img/domainmodel.png)
 
 * O modelo de domínio representa as entidades e relacionamentos no sistema. O modelo é composto por três classes: Jogador, Organizador e Partida.
 
@@ -169,7 +171,7 @@ classDiagram
 
 * Os relacionamentos entre essas classes também são descritos no modelo. Um Jogador pode jogar em várias Partidas, e uma Partida pode ter vários Jogadores. Um Organizador pode organizar várias Partidas e uma Partida pode ser organizada por um Organizador. Um Organizador também pode gerenciar vários Jogadores, e um Jogador pode ser gerenciado por vários Organizadores. Todos estes foram definidos usando padrões de análise.
 ***
-# Figma
+# Prototipação
 
 ### link: https://www.figma.com/file/GHHIyuJPwRW3tXJI8y4Ja3/Untitled?node-id=1%3A3&t=AjHGx5uFtPK6zjIr-1
 ***
