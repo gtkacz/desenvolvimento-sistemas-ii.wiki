@@ -179,6 +179,64 @@ Por fim, a modelagem foi refinada e aprimorada levando em consideração padrõe
 
 
 ### Link: https://www.figma.com/proto/GHHIyuJPwRW3tXJI8y4Ja3/Untitled?node-id=1%3A4&scaling=scale-down&page-id=1%3A3&starting-point-node-id=1%3A4
+
+
+**Frame 1:** Na tela inicial o usuário pode buscar jogos públicos e ao selecionar um desses jogos é
+direcionado para a página onde mostra diversas informações referentes à essa partida, além
+disso, no header da página, é possível selecionar a opção de criar uma partida, buscar por uma
+partida e uma opção que vai para o perfil do usuário.
+
+**Frame 2:** Na tela de criação de partida, o usuário pode criar um jogo semanal contendo nome
+do jogo, endereço, data, horário, tipo de jogo, duração, número de vagas e a idade mínima
+para participar do jogo.
+
+**Frame 3:** Esta tela é responsável por mostrar para o usuário a lista de jogadores da sua partida
+criada, fazendo assim com que fique responsável por aceitar ou recusar a entrada desses
+jogadores amadores, além de ter o poder de ver o perfil das pessoas selecionadas.
+
+**Frame 4:** Tela de perfil do usuário, responsável por mostrar os jogos agendados mensalmente
+como também os jogos avulsos tendo a opção de criar uma partida, além da foto de perfil do
+usuário e suas habilidades que vão aumentando a cada jogo que o usuário participa.
+
+**Frame 5:** Também na tela de perfil do usuário porem com o botão arena ativo, essa tela é
+responsável por mostrar para o usuário arenas que podem ser reservadas utilizando o sistema,
+direcionando o usuário para uma tela que mostre as informações referentes à arena
+selecionada.
+
+**Frame 6:** Esta tela também é responsável por mostrar para o usuário a lista de jogadores da sua
+partida criada, recebendo uma notificação de jogador aceito.
+
+**Frame 7:** Esta tela também é responsável por mostrar para o usuário a lista de jogadores da sua
+partida criada, recebendo uma notificação de jogador recusado.
+
+**Frame 8:** Tela que vai mostrar para o usuário todas as informações a respeito da partida
+selecionada para jogar, contendo o nome da partida, localização, número de jogadores
+restantes para completar a partida, data e horário além de ter uma descrição rápida realizada
+pelo organizador sobre a partida, contendo um botão com a função de se inscrever para
+participar desta partida de futebol.
+
+**Frame 9:** Tela que vai mostrar para o usuário uma lista de jogadores amadores que participarão
+de uma determinada partida, podendo visualizar o perfil desses outros jogadores, além disso,
+essa tela conta com um botão que tem a função de compartilhar a lista de jogadores com
+outros jogadores e um botão com a função de convidar outras pessoas para participarem.
+
+**Frame 10:** Mesma tela que o frame 8 porem com o botão de quero jogar já previamente
+selecionado, esse botão agora tem a função de cancelar a inscrição do usuário para a partida,
+assim deixando sua vaga livre para outros possíveis jogadores.
+
+**Frame 11:** Tela de informações sobre a partida criada pelo fundador de uma partida, com um
+botão com a função de cancelar totalmente uma partida já criada.
+
+**Frame 12:** tela a qual o usuário é direcionado após escolher por cancelar uma partida, nesta
+tela, é disponibilizado para o usuário, um campo de texto livre onde é explicado o motivo do
+cancelamento da partida, além de um “checkbox” confirmando o usuário que deseja cancelar
+totalmente uma partida, fazendo assim com que os jogadores já inscritos, recebem uma
+notificação referente ao cancelamento.
+
+**Frame 13:** Essa tela é responsável por mostrar o perfil do usuário, contendo sua foto e algumas
+informações básicas como seu nome, sua posição em campo, cidade onde vive, idade e uma
+caixa para escreve uma breve descrição à respeito de si mesmo. 
+
 ***
 
 # Levantamento e especificação de requisitos
