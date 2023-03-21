@@ -182,6 +182,7 @@ Por fim, a modelagem foi refinada e aprimorada levando em consideração padrõe
 ***
 
 # Levantamento e especificação de requisitos
+https://docs.google.com/document/d/1KVj15TS8QifxF37lOlHEeZdBuWXGfxx5VSlFeaEav9g/edit?usp=sharing
 
 1. Requisitos funcionais  
 &nbsp;1.1. Cadastro, autenticação e autorização: o sistema deve permitir que os usuários
