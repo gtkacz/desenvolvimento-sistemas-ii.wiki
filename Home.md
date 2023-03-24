@@ -155,7 +155,7 @@ classDiagram
     Jogador "2..*" -- "1" Partida : participa de
     Organizador "1" -- "1" Partida : organiza
     Organizador "1" -- "1" ListaJogadores : gerencia
-    ListaJogadores "1..*" -- "*" Jogador : contém
+    ListaJogadores "1..*" o-- "*" Jogador
     Local "1" -- "1" Partida : ocorre em
 ```
 
