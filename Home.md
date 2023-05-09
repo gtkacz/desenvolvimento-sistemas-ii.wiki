@@ -403,3 +403,43 @@ inscrever em futuras partidas, a critério do organizador da partida.
 &nbsp;3.12. Os organizadores de partidas têm o direito de cancelar a partida a qualquer
 momento, desde que justifiquem o cancelamento e notifiquem todos os
 jogadores inscritos na partida.  
+
+
+***
+
+# Diagrama de sequência de projeto - Caso de Uso Encontrar Partidas
+
+```mermaid
+sequenceDiagram
+    participant Jogador
+    participant Aplicativo
+    participant Sistema
+    participant ListaPartidas
+    participant DetalhesPartida
+    participant UsuarioController
+    participant OrganizadorController
+    participant ListaJogadoresController
+    participant LocalController
+    participant PartidaController
+
+    Jogador->>+Aplicativo: seleciona opção "Encontrar Partidas"
+    Aplicativo->>+Sistema: acessa localização atual do jogador
+    Sistema->>+ListaPartidas: busca partidas próximas à localização do jogador
+    Sistema-->>-Aplicativo: retorna lista de partidas
+    Jogador->>+Aplicativo: filtra lista de partidas por data, horário, localização ou nível de habilidade
+    Aplicativo->>+Sistema: solicita detalhes da partida selecionada
+    Sistema->>+DetalhesPartida: busca informações detalhadas da partida
+    Sistema-->>-Aplicativo: retorna informações detalhadas da partida
+    Jogador->>+UsuarioController: opta por se inscrever na partida
+    UsuarioController->>+Sistema: solicita formulário de inscrição
+    Sistema->>+UsuarioController: retorna formulário de inscrição
+    Jogador->>+UsuarioController: preenche o formulário de inscrição
+    UsuarioController->>+PartidaController: adiciona jogador à partida
+    PartidaController->>+ListaJogadoresController: adiciona jogador à lista de jogadores
+    ListaJogadoresController->>+PartidaController: confirma adição do jogador
+    PartidaController->>+LocalController: verifica disponibilidade do local
+    LocalController-->>-PartidaController: retorna disponibilidade do local
+    PartidaController->>+OrganizadorController: notifica organizador sobre nova inscrição
+    OrganizadorController-->>-PartidaController: retorna confirmação de notificação
+    UsuarioController-->>-Jogador: exibe mensagem de confirmação de inscrição
+```
