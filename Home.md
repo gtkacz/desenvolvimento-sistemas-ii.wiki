@@ -410,36 +410,54 @@ jogadores inscritos na partida.
 # Diagrama de sequência de projeto - Caso de Uso Encontrar Partidas
 
 ```mermaid
-sequenceDiagram
-    participant Jogador
-    participant Aplicativo
-    participant Sistema
-    participant ListaPartidas
-    participant DetalhesPartida
-    participant UsuarioController
-    participant OrganizadorController
-    participant ListaJogadoresController
-    participant LocalController
-    participant PartidaController
 
-    Jogador->>+Aplicativo: seleciona opção "Encontrar Partidas"
-    Aplicativo->>+Sistema: acessa localização atual do jogador
-    Sistema->>+ListaPartidas: busca partidas próximas à localização do jogador
-    Sistema-->>-Aplicativo: retorna lista de partidas
-    Jogador->>+Aplicativo: filtra lista de partidas por data, horário, localização ou nível de habilidade
-    Aplicativo->>+Sistema: solicita detalhes da partida selecionada
-    Sistema->>+DetalhesPartida: busca informações detalhadas da partida
-    Sistema-->>-Aplicativo: retorna informações detalhadas da partida
-    Jogador->>+UsuarioController: opta por se inscrever na partida
-    UsuarioController->>+Sistema: solicita formulário de inscrição
-    Sistema->>+UsuarioController: retorna formulário de inscrição
-    Jogador->>+UsuarioController: preenche o formulário de inscrição
-    UsuarioController->>+PartidaController: adiciona jogador à partida
-    PartidaController->>+ListaJogadoresController: adiciona jogador à lista de jogadores
-    ListaJogadoresController->>+PartidaController: confirma adição do jogador
-    PartidaController->>+LocalController: verifica disponibilidade do local
-    LocalController-->>-PartidaController: retorna disponibilidade do local
-    PartidaController->>+OrganizadorController: notifica organizador sobre nova inscrição
-    OrganizadorController-->>-PartidaController: retorna confirmação de notificação
-    UsuarioController-->>-Jogador: exibe mensagem de confirmação de inscrição
+sequenceDiagram
+participant Jogador
+participant telaJogador
+participant UsuarioController
+participant OrganizadorController
+participant ListaJogadoresController
+participant LocalController
+participant PartidaController
+participant ListaPartidasController
+participant DetalhesPartidaController
+
+telaJogador->>+UsuarioController: seleciona opção "Encontrar Partidas"
+
+UsuarioController->>+ListaPartidasController: buscarPartidasProximas(localizacaoJogador: LocalizacaoJogador)
+
+ListaPartidasController-->>-telaJogador: retornaListaPartidas(partidas: List<Partida>)
+
+telaJogador->>+UsuarioController: filtraListaPartidas(partidas: List<Partida>): List<Partida>
+
+UsuarioController->>+DetalhesPartidaController: buscarDetalhesPartida(partidaId: int): DetalhesPartida
+
+DetalhesPartidaController->>+PartidaController: getPartida(partidaId: int): Partida
+
+PartidaController-->>-UsuarioController: retornaPartida(partida: Partida)
+
+telaJogador->>+UsuarioController: optaPorInscricao(partida: Partida)
+
+UsuarioController->>+PartidaController: solicitarFormularioInscricao(partida: Partida): FormularioInscricao
+
+telaJogador->>+UsuarioController: preencheFormularioInscricao(formulario: FormularioInscricao)
+
+UsuarioController->>+PartidaController: inscreverJogador(partidaId: int, formulario: FormularioInscricao): boolean
+
+PartidaController->>+ListaJogadoresController: adicionarJogador(partidaId: int, jogadorId: int): boolean
+
+ListaJogadoresController->>+PartidaController: confirmarAdicaoJogador(partidaId: int, jogadorId: int): boolean
+
+PartidaController->>+LocalController: verificarDisponibilidade(localizacao: Localizacao): boolean
+
+LocalController-->>-PartidaController: retornaDisponibilidade(disponivel: boolean)
+
+PartidaController->>+OrganizadorController: notificarOrganizador(partidaId: int, jogadorId: int): boolean
+
+OrganizadorController-->>-PartidaController: retornaConfirmacaoNotificacao(confirmado: boolean)
+
+UsuarioController-->>-telaJogador: exibirMensagemConfirmacaoInscricao(msg: String)
+
+
+
 ```
