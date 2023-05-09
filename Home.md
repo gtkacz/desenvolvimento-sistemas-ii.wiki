@@ -459,5 +459,22 @@ OrganizadorController-->>-PartidaController: retornaConfirmacaoNotificacao(confi
 UsuarioController-->>-telaJogador: exibirMensagemConfirmacaoInscricao(msg: String)
 
 
-
 ```
+
+Criador: o padrão Criador foi aplicado ao objeto PartidaController, que é responsável por criar e gerenciar objetos do tipo Partida. O motivo é que a criação de uma Partida só pode ser realizada por este objeto, uma vez que ele possui as informações necessárias para criá-la, como o local e o organizador da partida.
+
+Especialista na Informação: o padrão Especialista na Informação foi aplicado ao objeto DetalhesPartidaController, que é responsável por solicitar e gerenciar as informações detalhadas de uma partida. O motivo é que este objeto possui as informações necessárias para executar esta tarefa de forma eficiente, como o acesso às informações de uma partida específica.
+
+Acoplamento Baixo: o padrão Acoplamento Baixo foi aplicado para minimizar a dependência entre os objetos, evitando que a mudança em um objeto afete o funcionamento de outros. Isso foi feito através da utilização de interfaces entre os objetos, como a InterfaceJogador e o UsuarioController, reduzindo o acoplamento e aumentando a flexibilidade do sistema.
+
+Controlador: o padrão Controlador foi aplicado aos objetos UsuarioController, ListaPartidasController, ListaJogadoresController, LocalController e OrganizadorController, que são responsáveis por gerenciar a interação entre as interfaces do sistema e as entidades do domínio. O motivo é que esses objetos agem como intermediários, controlando o fluxo de informação e garantindo que as operações sejam executadas corretamente.
+
+Coesão Alta: o padrão Coesão Alta foi aplicado para garantir que cada objeto tenha uma única responsabilidade bem definida. Isso foi feito através da definição clara das responsabilidades de cada objeto, como a responsabilidade do objeto LocalController em verificar a disponibilidade do local para a realização da partida.
+
+Polimorfismo: o padrão Polimorfismo foi aplicado através da utilização de interfaces, permitindo que diferentes objetos possam ser tratados de forma polimórfica. Isso foi feito através da InterfaceJogador, que permite que diferentes tipos de jogadores possam interagir com o sistema de forma transparente.
+
+Fabricação: o padrão Fabricação foi aplicado ao objeto PartidaController, que é responsável por criar e gerenciar objetos do tipo Partida. O motivo é que a criação de uma Partida requer a combinação de várias entidades do domínio, como o local, os jogadores e o organizador, e este objeto é o responsável por realizar essa tarefa de forma eficiente.
+
+Indireção: o padrão Indireção foi aplicado para evitar a dependência direta entre objetos, permitindo a utilização de intermediários para a comunicação entre eles. Isso foi feito através dos objetos de controle, como o UsuarioController e o OrganizadorController, que atuam como intermediários entre as interfaces do sistema e as entidades do domínio.
+
+Variações Protegidas: o padrão Variações Protegidas foi aplicado para proteger o sistema de variações em objetos externos, isolando o sistema dessas variações através da utilização de interfaces. Isso foi feito através da
