@@ -477,4 +477,4 @@ Fabricação: o padrão Fabricação foi aplicado ao objeto PartidaController, q
 
 Indireção: o padrão Indireção foi aplicado para evitar a dependência direta entre objetos, permitindo a utilização de intermediários para a comunicação entre eles. Isso foi feito através dos objetos de controle, como o UsuarioController e o OrganizadorController, que atuam como intermediários entre as interfaces do sistema e as entidades do domínio.
 
-Variações Protegidas: o padrão Variações Protegidas foi aplicado para proteger o sistema de variações em objetos externos, isolando o sistema dessas variações através da utilização de interfaces. Isso foi feito através da
+Variações Protegidas: o padrão Variações Protegidas foi aplicado para proteger o sistema de variações em objetos externos, isolando o sistema dessas variações através da utilização de interfaces. Isso foi feito através da implementação da classe InterfaceJogador, que atua como uma interface entre o sistema e o jogador, protegendo o sistema de possíveis variações no objeto jogador.
