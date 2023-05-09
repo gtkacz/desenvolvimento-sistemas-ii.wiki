@@ -55,7 +55,7 @@
 | **Atores** | Jogador |
 | **Sumário** | Permitir que o jogador encontre partidas de futebol amador próximas à sua localização. |
 | **Pré-condição** | O jogador deve estar logado na plataforma. O GPS do celular do jogador deve estar habilitado. Deve haver partidas disponíveis na plataforma. |
-| **Pós-condição** | O jogador está inscrito na partida selecionada. O organizador da partida recebeu uma notificação sobre a inscrição do jogador. |
+| **Pós-condição** | O jogador foi inscrito na partida selecionada. O organizador da partida recebeu uma notificação sobre a inscrição do jogador. |
 | **Pontos de Inclusão** |  |
 | **Pontos de Extensão** |  |
 
