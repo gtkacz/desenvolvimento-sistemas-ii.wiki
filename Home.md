@@ -461,6 +461,8 @@ UsuarioController-->>-telaJogador: exibirMensagemConfirmacaoInscricao(msg: Strin
 
 ```
 
+## Padrões GRASP aplicados, descritos e seus motivos de utilização
+
 Criador: o padrão Criador foi aplicado ao objeto PartidaController, que é responsável por criar e gerenciar objetos do tipo Partida. O motivo é que a criação de uma Partida só pode ser realizada por este objeto, uma vez que ele possui as informações necessárias para criá-la, como o local e o organizador da partida.
 
 Especialista na Informação: o padrão Especialista na Informação foi aplicado ao objeto DetalhesPartidaController, que é responsável por solicitar e gerenciar as informações detalhadas de uma partida. O motivo é que este objeto possui as informações necessárias para executar esta tarefa de forma eficiente, como o acesso às informações de uma partida específica.
