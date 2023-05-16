@@ -484,3 +484,77 @@ Variações Protegidas: o padrão Variações Protegidas foi aplicado para prote
 ## Modularização
 
 ![Diagrama de componentes](http://www.plantuml.com/plantuml/svg/ZPJ1Sjem48RlF8MQNC8XyQMd7ZfnZ4FeWF4OqawcoJ0RUmDgRCcLPLBQwTFqa0Ve8_1YbMt6eB0avSACzMi__TfVUrveKBhCqiwx11-uG3Rmni5rD6GBhVFYW-CeU3gRSxqexyi2LIo5Hg7FOfav2GYEwMEPPQWS8pbzIENJ-szEWajCPUuKAdOouC9HMCXInLWu0lNUjiskWIbTE9ts7Dvu58u3FvZEtElfbVaVUExKF_dHPOQTIu52iwFH-czIff8boDooEXYFOVsy_YDlnQqmsYC61ODIBsQPD49anqC-N-YBj4G2T3a8UhEHE_Mk_CbXa2-gIr2WM0XAymIANPWfcSmoqF422nlQLuY2e7gHRumrtCDKJ_4jSHSOAmID3T86UYiWU0OKk7t_RPzzL2XYVi1d1WBcI3kzmTJqb417bT5mwDxuqIjWTmbfXVqavv18XHPNLMRp55QeNb13BXwfz8JX2vIRfpm6pPTsIlAS7OyLY3bkGpZneyy3ptyjWXDKIxv-biL_XB2ejB4vS0WfjdcmICEnOGp6mMkKeOmXvJ_t8QciV4bXWwQb-bvANk0UZCgSHQ8xh-FMIfjjMErLZuoHe7-eVDlfVHlAc13pBMB42xsAv8w1dZjrBzn9tOi4DDn3WUpe0aHS9wW7YRJEt6gEDzdSZhjWwaUNhlUohGEXKJr0ZBjb-EQZgVDbmVLEK7f-w0SzF_1kJhhizFGZwtJs4bVxt6Hj4q4fsAyECxytffvhqjC4IsENtc1Fhqikab7pDlVqrDpnwYbIxo3qrDmOrGE0Pj0FFZA4i7cvjjv-h6wUTplr-jUs2NURMvkr7MW4TiVlTbjTbx1clscBzGmh0JclAs7roL9IWvPMqhEHrfBpp2ZjDz18ZVzgYRW7wqkZsVgc5PHnMaaPfvMqSLfB6Q-KLeSguRQXPj6QSBIYXXzUjk_LNl_TEKUHb5dw3m00)
+
+**INTERFACE-> AUTH_ MODULE->  AUTH_SERVICE- > BANCO DE DADOS**
+
+* Interface: A interface representa a camada de apresentação do sistema, onde os usuários interagem com a aplicação. Ela pode ser uma interface gráfica, uma API ou qualquer outra forma de interação com o sistema. A interface permite que os usuários forneçam suas credenciais (como nome de usuário e senha) para autenticação.
+
+* Auth_Module: O Auth_Module é responsável por lidar com as funcionalidades de autenticação no sistema. Ele recebe as credenciais dos usuários da interface e realiza as verificações necessárias para autenticá-los. Isso pode envolver a validação das credenciais, verificação de permissões e outras lógicas relacionadas à autenticação.
+
+* Auth_Service: O Auth_Service é o componente responsável por fornecer os serviços relacionados à autenticação. Ele pode conter a lógica para verificar as credenciais fornecidas pelos usuários, comparando-as com as informações armazenadas no banco de dados, por exemplo. O Auth_Module se conecta ao Auth_Service para acessar esses serviços de autenticação.
+
+* Banco de Dados: O banco de dados armazena as informações necessárias para autenticação, como detalhes dos usuários registrados, senhas criptografadas, permissões e outros dados relacionados. O Auth_Service se conecta ao banco de dados para acessar e manipular essas informações durante o processo de autenticação.
+
+A conexão entre a Interface e o Auth_Module é necessária para transmitir as credenciais dos usuários para a camada de autenticação. A partir daí, o Auth_Module se conecta ao Auth_Service para utilizar os serviços de autenticação oferecidos. Além disso, o Auth_Service precisa se conectar ao banco de dados para acessar as informações necessárias para autenticação. Essa conexão em cadeia permite que o sistema verifique as credenciais dos usuários e determine se eles têm permissão para acessar os recursos protegidos pelo sistema.
+ 
+**INTERFACE-> FIND_MATCHES_ MODULE->  MATCH_SERVICE- > BANCO DE DADOS**
+
+* Interface: A interface representa a camada de apresentação do sistema, onde os usuários interagem com a aplicação. Ela pode ser uma interface gráfica, uma API ou qualquer outra forma de interação com o sistema. A interface permite que os usuários solicitem a busca por partidas disponíveis no sistema.
+
+* Find_Matches_Module: O Find_Matches_Module é responsável por lidar com a funcionalidade de busca de partidas no sistema. Ele recebe as solicitações de busca de partidas da interface e realiza a lógica necessária para encontrar partidas que atendam aos critérios especificados pelos usuários. Isso pode envolver a consulta a diferentes fontes de dados e a aplicação de algoritmos de correspondência.
+
+* Match_Service: O Match_Service é o componente responsável por fornecer os serviços relacionados à busca de partidas. Ele pode conter a lógica para encontrar partidas disponíveis no sistema com base em critérios como localização, preferências dos usuários, disponibilidade de jogadores, etc. O Find_Matches_Module se conecta ao Match_Service para acessar esses serviços de busca de partidas.
+
+* Banco de Dados: O banco de dados armazena as informações relevantes para a busca de partidas, como perfis de usuários, detalhes de partidas agendadas, preferências de jogadores e outros dados relacionados. O Match_Service se conecta ao banco de dados para acessar e recuperar as informações necessárias durante o processo de busca de partidas.
+
+A conexão entre a Interface e o Find_Matches_Module é necessária para transmitir as solicitações de busca de partidas dos usuários para a camada de lógica de busca de partidas. A partir daí, o Find_Matches_Module se conecta ao Match_Service para utilizar os serviços de busca de partidas oferecidos. Além disso, o Match_Service precisa se conectar ao banco de dados para acessar as informações relevantes para a busca de partidas. Essa conexão em cadeia permite que o sistema encontre e apresente as partidas disponíveis que correspondam aos critérios fornecidos pelos usuários.
+
+**INTERFACE-> CREATE_MATCHES_ MODULE-> MATCH_SERVICE- > BANCO DE DADOS**
+
+* Interface: A interface representa a camada de apresentação do sistema, onde os usuários interagem com a aplicação. Ela pode ser uma interface gráfica, uma API ou qualquer outra forma de interação com o sistema. A interface permite que os usuários solicitem a criação de novas partidas no sistema.
+
+* CREATE_Matches_Module: O CREATE_Matches_Module é responsável por lidar com a funcionalidade de criação de partidas no sistema. Ele recebe as solicitações de criação de partidas da interface e realiza a lógica necessária para criar uma nova partida, com base nos parâmetros fornecidos pelos usuários. Isso pode envolver a validação dos dados, a criação de registros no banco de dados e a atualização de outras informações relacionadas às partidas.
+
+* Match_Service: O Match_Service é o componente responsável por fornecer os serviços relacionados à criação e gerenciamento de partidas. Ele pode conter a lógica para criar uma nova partida, verificar a disponibilidade de jogadores, atualizar informações sobre as partidas existentes, entre outras funcionalidades relacionadas. O CREATE_Matches_Module se conecta ao Match_Service para acessar esses serviços de criação de partidas.
+
+* Banco de Dados: O banco de dados armazena as informações relevantes para a criação e gerenciamento de partidas, como detalhes das partidas, informações dos jogadores, horários disponíveis e outras informações relacionadas. O Match_Service se conecta ao banco de dados para armazenar e recuperar as informações necessárias durante o processo de criação de partidas.
+
+A conexão entre a Interface e o CREATE_Matches_Module é necessária para transmitir as solicitações de criação de partidas dos usuários para a camada de lógica de criação de partidas. A partir daí, o CREATE_Matches_Module se conecta ao Match_Service para utilizar os serviços de criação de partidas oferecidos. Além disso, o Match_Service precisa se conectar ao banco de dados para armazenar as informações da nova partida criada. Essa conexão em cadeia permite que o sistema crie e registre novas partidas no sistema com base nos dados fornecidos pelos usuários.
+
+
+**INTERFACE-> MANAGE_MATCHES_ MODULE->  MATCH_SERVICE- > BANCO DE DADOS**
+
+
+* Interface: A interface representa a camada de apresentação do sistema, onde os usuários interagem com a aplicação. Ela pode ser uma interface gráfica, uma API ou qualquer outra forma de interação com o sistema. A interface permite que os usuários realizem operações de gerenciamento nas partidas existentes, como atualização de informações, cancelamento de partidas, atribuição de jogadores, etc.
+
+* Manage_Matches_Module: O Manage_Matches_Module é responsável por lidar com a funcionalidade de gerenciamento de partidas no sistema. Ele recebe as solicitações de gerenciamento de partidas da interface e realiza a lógica necessária para atualizar as informações das partidas, de acordo com as ações solicitadas pelos usuários. Isso pode envolver a validação das ações, a atualização dos registros no banco de dados e o envio de notificações aos jogadores afetados.
+
+* Match_Service: O Match_Service é o componente responsável por fornecer os serviços relacionados ao gerenciamento de partidas. Ele pode conter a lógica para atualizar informações das partidas, verificar a disponibilidade de jogadores, cancelar partidas, atribuir jogadores a partidas, entre outras funcionalidades relacionadas ao gerenciamento. O Manage_Matches_Module se conecta ao Match_Service para acessar esses serviços de gerenciamento de partidas.
+
+* Banco de Dados: O banco de dados armazena as informações relevantes para o gerenciamento de partidas, como detalhes das partidas, informações dos jogadores, status das partidas, entre outras informações relacionadas. O Match_Service se conecta ao banco de dados para armazenar e recuperar as informações necessárias durante o processo de gerenciamento de partidas.
+
+A conexão entre a Interface e o Manage_Matches_Module é necessária para transmitir as solicitações de gerenciamento de partidas dos usuários para a camada de lógica de gerenciamento de partidas. A partir daí, o Manage_Matches_Module se conecta ao Match_Service para utilizar os serviços de gerenciamento de partidas oferecidos. Além disso, o Match_Service precisa se conectar ao banco de dados para atualizar as informações das partidas. Essa conexão em cadeia permite que o sistema gerencie as partidas existentes, permitindo a realização de ações como atualização de informações, cancelamento de partidas, atribuição de jogadores, entre outros, de acordo com as solicitações dos usuários.
+
+
+**INTERFACE-> RATE_PLAYERS_ MODULE->  RATING_SERVICE- > BANCO DE DADOS**
+
+
+* Interface: A interface representa a camada de apresentação do sistema, onde os usuários interagem com a aplicação. Ela pode ser uma interface gráfica, uma API ou qualquer outra forma de interação com o sistema. A interface permite que os usuários forneçam avaliações para os jogadores após uma partida.
+
+* Rate_Players_Module: O Rate_Players_Module é responsável por lidar com a funcionalidade de avaliação de jogadores no sistema. Ele recebe as avaliações dos jogadores fornecidas pela interface e realiza a lógica necessária para armazenar e processar essas avaliações. Isso pode envolver cálculos de classificação, atualização de estatísticas dos jogadores e outras operações relacionadas às avaliações.
+
+* Rating_Service: O Rating_Service é o componente responsável por fornecer os serviços relacionados à avaliação de jogadores. Ele pode conter a lógica para processar as avaliações dos jogadores, calcular as classificações e atualizar as estatísticas dos jogadores com base nas avaliações recebidas. O Rate_Players_Module se conecta ao Rating_Service para acessar esses serviços de avaliação de jogadores.
+
+* Banco de Dados: O banco de dados armazena as informações relevantes para a avaliação de jogadores, como as avaliações individuais dos jogadores, suas classificações, estatísticas, entre outras informações relacionadas. O Rating_Service se conecta ao banco de dados para armazenar e recuperar as informações necessárias durante o processo de avaliação de jogadores.
+
+A conexão entre a Interface e o Rate_Players_Module é necessária para transmitir as avaliações dos jogadores para a camada de lógica de avaliação. A partir daí, o Rate_Players_Module se conecta ao Rating_Service para utilizar os serviços de avaliação de jogadores oferecidos. Além disso, o Rating_Service precisa se conectar ao banco de dados para armazenar as informações de avaliação e atualizar as estatísticas dos jogadores. Essa conexão em cadeia permite que o sistema colete as avaliações dos jogadores e realize cálculos para gerar classificações e estatísticas atualizadas com base nas avaliações fornecidas pelos usuários.
+
+
+**LOCATION_SERVICE- > BANCO DE DADOS**
+
+
+* Location_Service: O Location_Service é o componente responsável por fornecer serviços relacionados à localização no sistema. Ele pode conter a lógica para obter informações de localização, como coordenadas geográficas, endereços, nomes de lugares, entre outros dados relacionados à localização.
+
+* Banco de Dados: O banco de dados armazena as informações necessárias para o sistema, incluindo informações de localização. Ele é usado para persistir e recuperar os dados relevantes para as funcionalidades que envolvem localização no sistema.
+
+A conexão entre o Location_Service e o Banco de Dados permite que o sistema gerencie e utilize informações de localização de forma eficiente e confiável, garantindo a funcionalidade correta das características relacionadas à localização no projeto.
