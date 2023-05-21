@@ -481,7 +481,11 @@ Indireção: o padrão Indireção foi aplicado para evitar a dependência diret
 
 Variações Protegidas: o padrão Variações Protegidas foi aplicado para proteger o sistema de variações em objetos externos, isolando o sistema dessas variações através da utilização de interfaces. Isso foi feito através da implementação da classe InterfaceJogador, que atua como uma interface entre o sistema e o jogador, protegendo o sistema de possíveis variações no objeto jogador.
 
-## Modularização
+
+***
+
+
+# Modularização - Diagrama de componentes
 
 ![Diagrama de componentes](http://www.plantuml.com/plantuml/svg/ZPJ1Sjem48RlF8MQNC8XyQMd7ZfnZ4FeWF4OqawcoJ0RUmDgRCcLPLBQwTFqa0Ve8_1YbMt6eB0avSACzMi__TfVUrveKBhCqiwx11-uG3Rmni5rD6GBhVFYW-CeU3gRSxqexyi2LIo5Hg7FOfav2GYEwMEPPQWS8pbzIENJ-szEWajCPUuKAdOouC9HMCXInLWu0lNUjiskWIbTE9ts7Dvu58u3FvZEtElfbVaVUExKF_dHPOQTIu52iwFH-czIff8boDooEXYFOVsy_YDlnQqmsYC61ODIBsQPD49anqC-N-YBj4G2T3a8UhEHE_Mk_CbXa2-gIr2WM0XAymIANPWfcSmoqF422nlQLuY2e7gHRumrtCDKJ_4jSHSOAmID3T86UYiWU0OKk7t_RPzzL2XYVi1d1WBcI3kzmTJqb417bT5mwDxuqIjWTmbfXVqavv18XHPNLMRp55QeNb13BXwfz8JX2vIRfpm6pPTsIlAS7OyLY3bkGpZneyy3ptyjWXDKIxv-biL_XB2ejB4vS0WfjdcmICEnOGp6mMkKeOmXvJ_t8QciV4bXWwQb-bvANk0UZCgSHQ8xh-FMIfjjMErLZuoHe7-eVDlfVHlAc13pBMB42xsAv8w1dZjrBzn9tOi4DDn3WUpe0aHS9wW7YRJEt6gEDzdSZhjWwaUNhlUohGEXKJr0ZBjb-EQZgVDbmVLEK7f-w0SzF_1kJhhizFGZwtJs4bVxt6Hj4q4fsAyECxytffvhqjC4IsENtc1Fhqikab7pDlVqrDpnwYbIxo3qrDmOrGE0Pj0FFZA4i7cvjjv-h6wUTplr-jUs2NURMvkr7MW4TiVlTbjTbx1clscBzGmh0JclAs7roL9IWvPMqhEHrfBpp2ZjDz18ZVzgYRW7wqkZsVgc5PHnMaaPfvMqSLfB6Q-KLeSguRQXPj6QSBIYXXzUjk_LNl_TEKUHb5dw3m00)
 
@@ -560,3 +564,13 @@ A conexão entre a Interface e o Rate_Players_Module é necessária para transmi
 * Banco de Dados: O banco de dados armazena as informações necessárias para o sistema, incluindo informações de localização. Ele é usado para persistir e recuperar os dados relevantes para as funcionalidades que envolvem localização no sistema.
 
 A conexão entre o Location_Service e o Banco de Dados permite que o sistema gerencie e utilize informações de localização de forma eficiente e confiável, garantindo a funcionalidade correta das características relacionadas à localização no projeto.
+
+
+***
+
+
+# Descrição da arquitetura do sistema
+
+![Diagrama de pacotes](https://www.plantuml.com/plantuml/svg/ZPBDIiGm483lVOgmztq5sRgAA2XUF2qUXcGimJGfqyIB-33YmGVOHyYBsQuOIMSJckjyyytFP3Tw81zwqmmWNw53iMa7eoN4x_ZbDkAz4TDBiJtqe40e5Er0EABrEJY_mwtrI2yWSUQUnX0_IRldK_oZAVaUi8j7gJDJmkxZKGNZJdM3H-kN3QRQUVYtQ2fSjbvRwQmd8F48vBM2aPavijg-9_sVniHPTBNp1WcjrBMEERBQthw1cHFlN0VA4NBvaiZSzLDVJGcPy709LheK-ligaw7mbyHsUy5lNONv-Qe9x2nLbcswBZ-xlUKuCyWtSswE0faFK81uvoMIjLm0TsXLwCqF)
+
+Código fonte: https://www.plantuml.com/plantuml/svg/ZPBDIiGm483lVOgmztq5sRgAA2XUF2qUXcGimJGfqyIB-33YmGVOHyYBsQuOIMSJckjyyytFP3Tw81zwqmmWNw53iMa7eoN4x_ZbDkAz4TDBiJtqe40e5Er0EABrEJY_mwtrI2yWSUQUnX0_IRldK_oZAVaUi8j7gJDJmkxZKGNZJdM3H-kN3QRQUVYtQ2fSjbvRwQmd8F48vBM2aPavijg-9_sVniHPTBNp1WcjrBMEERBQthw1cHFlN0VA4NBvaiZSzLDVJGcPy709LheK-ligaw7mbyHsUy5lNONv-Qe9x2nLbcswBZ-xlUKuCyWtSswE0faFK81uvoMIjLm0TsXLwCqF
